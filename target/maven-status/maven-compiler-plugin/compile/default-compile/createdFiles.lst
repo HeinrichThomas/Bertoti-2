@@ -1,0 +1,5 @@
+com/example/demo/repository/CervejaRepository.class
+com/example/demo/controller/CervejaController.class
+com/example/demo/service/CervejaService.class
+com/example/demo/model/Cerveja.class
+com/example/demo/CervejaAplication.class
